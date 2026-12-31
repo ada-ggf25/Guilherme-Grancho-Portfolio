@@ -6,7 +6,7 @@ My personal website, live at [guilherme-grancho-portfolio.vercel.app](https://gu
 
 - **Home:** a short introduction, news, and papers with links to the text, code and videos.
 - **Background:** education, research, teaching, industry, talks, awards, activities and certificates.
-- **Portrait:** press an equation in the margin and it moves the particles of the picture.
+- **Portrait:** press an equation, beside the portrait or below it on phones, and it moves the particles of the picture.
 - **Play:** a short game that opens from the top of the page.
 
 Every page is static, works on phones and with a keyboard, and respects the reduced motion setting.

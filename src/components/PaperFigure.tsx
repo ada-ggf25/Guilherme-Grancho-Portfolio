@@ -31,7 +31,7 @@ export function PaperFigure({ slug, title, figure }: PaperFigureProps) {
           src={`/images/papers/${slug}-thumb.webp`}
           alt=""
           {...THUMBNAIL}
-          sizes="(max-width: 560px) 92vw, 210px"
+          sizes="(max-width: 560px) 104px, 210px"
         />
       </button>
       {open && (
