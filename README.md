@@ -1,48 +1,47 @@
 # Guilherme Grancho - Personal Web Portfolio
 
+My personal website, live at [guilherme-grancho-portfolio.vercel.app](https://guilherme-grancho-portfolio.vercel.app/). It shows my news, papers and background, with a portrait made of particles that twelve famous equations can act on, and a version of Space Invaders built from the same particles.
+
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-16.0.7-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-3178C6?style=for-the-badge&logo=typescript)
-![SCSS](https://img.shields.io/badge/SCSS-1.86.3-CC6699?style=for-the-badge&logo=sass)
-![Once UI System](https://img.shields.io/badge/Once%20UI-1.2.4-000000?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)
+![SCSS](https://img.shields.io/badge/SCSS-modules-CC6699?style=for-the-badge&logo=sass)
 
 </div>
+
+The portrait and the game are drawn on a canvas and the equations are written in MathML, so neither needs a library.
 
 ## 📁 Project Structure
 
 ```text
 Guilherme-Grancho-Portfolio/
-├── public/                  # Static assets (avatar, favicons, trademarks)
+├── public/images/           # Portrait and paper figures
+├── scripts/                 # Checks that CI runs
 ├── src/
-│   ├── app/                 # Next.js App Router
-│   │   ├── api/             # Auth + OG image routes
-│   │   │   ├── authenticate/route.ts   # Password cookie setter
-│   │   │   ├── check-auth/route.ts     # Cookie verification
-│   │   │   └── og/generate/route.tsx   # Dynamic OG images
-│   │   ├── icon.tsx         # App icon
-│   │   ├── layout.tsx       # Root layout
-│   │   ├── not-found.tsx    # 404
-│   │   ├── page.tsx         # Home (single-page experience)
-│   │   ├── robots.ts        # robots.txt
-│   │   └── sitemap.ts       # sitemap.xml
-│   ├── components/          # UI components (navigation, cards, carousel, theming)
-│   ├── contexts/            # React contexts
-│   ├── resources/           # Content + design system configuration
-│   │   ├── content.tsx      # Portfolio data model (edit here)
-│   │   ├── once-ui.config.ts# Once UI config, base URL, routes, fonts
-│   │   ├── custom.css       # Global overrides
-│   │   └── icons.ts         # Icon definitions
-│   └── utils/               # Utilities (dates, scrolling)
+│   ├── app/                 # Pages, metadata, icons and global styles
+│   │   ├── page.tsx         # Home: introduction, news and papers
+│   │   └── background/      # Education, research, teaching, industry, awards
+│   ├── components/          # Interface, each with its own SCSS module
+│   ├── content/             # Everything the site says (edit here)
+│   ├── lib/
+│   │   ├── portrait/        # Particle engine
+│   │   │   └── laws/        # One file per equation
+│   │   └── game/            # Space Invaders
+│   └── types/               # Type declarations
 ├── environment.yaml         # Conda environment (optional)
-├── next.config.mjs          # Next.js configuration
-├── package.json             # Scripts and dependencies
-├── tsconfig.json            # TypeScript configuration
 └── LICENSE                  # CC BY-NC 4.0
 ```
+
+### Updating the content
+
+- **News, papers and background:** edit `src/content/news.ts`, `papers.ts` and `background.ts`.
+- **A new paper:** add its images to `public/images/papers` as `<slug>.webp` and `<slug>-thumb.webp` (960 × 720).
+- **Every update:** change `lastUpdated` in `src/content/site.ts`.
+- **A new equation:** add a file to `src/lib/portrait/laws`, list it in `laws/index.ts`, and describe it in `src/content/equations.ts`.
 
 ## 🚀 Getting Started
 
@@ -85,7 +84,7 @@ These steps ensure a reproducible Node runtime via Conda (Node and npm are provi
    ```bash
    npm run dev
    ```
-   The portfolio will be available at [http://localhost:3030](http://localhost:3030)
+   The website will be available at [http://localhost:3030](http://localhost:3030)
 
 Notes:
 
@@ -108,7 +107,7 @@ If you prefer not to use Conda, you can use your system Node.js:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/guilhermegrancho/Guilherme-Grancho-Portfolio.git
+   git clone https://github.com/ada-ggf25/Guilherme-Grancho-Portfolio.git
    cd Guilherme-Grancho-Portfolio
    ```
 
@@ -124,7 +123,7 @@ If you prefer not to use Conda, you can use your system Node.js:
    npm run dev
    ```
 
-   The portfolio will be available at [http://localhost:3030](http://localhost:3030)
+   The website will be available at [http://localhost:3030](http://localhost:3030)
 
 ### Development Options
 
@@ -144,11 +143,11 @@ npm start
 ### Other Commands
 
 ```bash
-# Run lint check message
-npm run lint
-
-# Export static site
-npm run export
+# The checks that CI runs
+npm run lint:check
+npm run format:check
+npm run check:american-english
+npm run build
 
 # Clean build artifacts (manual)
 rm -rf .next out dist build coverage .nyc_output
