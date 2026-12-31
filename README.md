@@ -2,6 +2,15 @@
 
 My personal website, live at [guilherme-grancho-portfolio.vercel.app](https://guilherme-grancho-portfolio.vercel.app/). It shows my news, papers and background, with a portrait made of particles that twelve famous equations can act on, and a version of Space Invaders built from the same particles.
 
+## ✨ What is on the site
+
+- **Home:** a short introduction, news, and papers with links to the text, code and videos.
+- **Background:** education, research, teaching, industry, talks, awards, activities and certificates.
+- **Portrait:** press an equation in the margin and it moves the particles of the picture.
+- **Play:** a short game that opens from the top of the page.
+
+Every page is static, works on phones and with a keyboard, and respects the reduced motion setting.
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -42,6 +51,15 @@ Guilherme-Grancho-Portfolio/
 - **A new paper:** add its images to `public/images/papers` as `<slug>.webp` and `<slug>-thumb.webp` (960 × 720).
 - **Every update:** change `lastUpdated` in `src/content/site.ts`.
 - **A new equation:** add a file to `src/lib/portrait/laws`, list it in `laws/index.ts`, and describe it in `src/content/equations.ts`.
+
+## 🔀 Workflow and releases
+
+1. Work on a branch with [Conventional Commits](https://www.conventionalcommits.org/), and open a pull request into `Guilherme_Grancho_PRs`.
+2. When the checks pass, merge it and open a pull request from `Guilherme_Grancho_PRs` into `main`.
+3. Merging into `main` deploys the site on Vercel.
+4. Tag the release on `main` with [Semantic Versioning](https://semver.org/), using the version in `package.json`, and describe it in the [releases](https://github.com/ada-ggf25/Guilherme-Grancho-Portfolio/releases).
+
+On every pull request, GitHub Actions checks linting, formatting, American English and the build. A second workflow applies lint and formatting fixes and commits them to the branch, so pull before you continue working.
 
 ## 🚀 Getting Started
 
@@ -96,7 +114,7 @@ Notes:
 
 ### Prerequisites
 
-- **Node.js** 20 or higher (provided by Conda environment)
+- **Node.js** 20.9 or higher (provided by Conda environment)
 - **npm** (provided by Conda environment)
 - **Make** (for convenience commands)
 
@@ -136,7 +154,7 @@ If you prefer not to use Conda, you can use your system Node.js:
 # Build the application
 npm run build
 
-# Start production server
+# Start production server on http://localhost:3000
 npm start
 ```
 
@@ -206,6 +224,6 @@ Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). See
 - Email: [guilhermegranchopro@gmail.com](mailto:guilhermegranchopro@gmail.com)
 - LinkedIn: [guilhermegrancho](https://www.linkedin.com/in/guilhermegrancho/)
 - GitHub: [ada-ggf25](https://github.com/ada-ggf25)
-- Google Scholar: [Guilherme Grancho](https://scholar.google.com/citations?user=lHeQn9gAAAAJ&hl=en&authuser=3)
+- Google Scholar: [Guilherme Grancho](https://scholar.google.com/citations?user=lHeQn9gAAAAJ)
 - YouTube: [GuilhermeGranchoPro](https://www.youtube.com/@GuilhermeGranchoPro)
 - Website: [guilherme-grancho-portfolio.vercel.app](https://guilherme-grancho-portfolio.vercel.app/)
