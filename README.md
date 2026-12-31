@@ -41,6 +41,7 @@ Guilherme-Grancho-Portfolio/
 │   │   │   └── laws/        # One file per equation
 │   │   └── game/            # Space Invaders
 │   └── types/               # Type declarations
+├── CLAUDE.md                # Instructions for Claude Code
 ├── environment.yaml         # Conda environment (optional)
 └── LICENSE                  # CC BY-NC 4.0
 ```
