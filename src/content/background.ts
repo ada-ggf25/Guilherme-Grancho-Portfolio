@@ -136,8 +136,8 @@ export const background: TimelineSection[] = [
       },
       {
         date: "Jun 2025",
-        title: "First place, LXthon hackathon",
-        text: "Best AI Medical Imaging Solution",
+        title: "Winner, medical imaging challenge",
+        text: "LXthon hackathon",
       },
       {
         date: "May 2025",
