@@ -1,0 +1,42 @@
+.page {
+  max-width: var(--page-width);
+  margin: auto;
+  padding-inline: var(--page-padding);
+  transition: opacity 0.5s;
+
+  &[data-playing="true"] {
+    opacity: 0.2;
+
+    /* Its particles have become the invaders. */
+    [data-portrait] {
+      opacity: 0;
+    }
+  }
+
+  main {
+    outline: 0;
+  }
+
+  @media (max-width: 1179px) {
+    max-width: none;
+  }
+
+  @media (max-width: 680px) {
+    overflow-x: clip;
+  }
+}
+
+.skip {
+  position: absolute;
+  top: -80px;
+  left: 12px;
+  z-index: 9;
+  padding: 12px 18px;
+  border-radius: 6px;
+  background: var(--ink);
+  color: var(--background);
+
+  &:focus {
+    top: 12px;
+  }
+}

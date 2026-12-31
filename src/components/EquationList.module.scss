@@ -1,0 +1,58 @@
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  button {
+    display: flex;
+    align-items: center;
+    min-height: 38px;
+    color: var(--soft);
+    font-size: 18px;
+    line-height: 1.2;
+    transition:
+      color 0.2s,
+      transform 0.16s var(--ease-out);
+
+    &:hover {
+      color: var(--ink);
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+
+    &[aria-pressed="true"] {
+      color: var(--link);
+    }
+  }
+
+  math {
+    font-family: var(--font-math), math;
+    font-size: 18px;
+  }
+
+  @media (max-width: 1179px) {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-inline: calc(-1 * var(--page-padding));
+    padding-inline: var(--page-padding);
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask: linear-gradient(
+      90deg,
+      transparent,
+      #000 18px calc(100% - 36px),
+      transparent
+    );
+
+    li {
+      flex: none;
+    }
+
+    button {
+      min-height: 48px;
+    }
+  }
+}

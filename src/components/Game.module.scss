@@ -1,0 +1,148 @@
+.game {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: var(--ui);
+  overflow: clip;
+
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    outline: 0;
+    cursor: none;
+    touch-action: none;
+  }
+
+  button {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--background);
+    font: 17px/1 var(--ui);
+    pointer-events: auto;
+
+    &:hover {
+      border-color: var(--ink);
+    }
+  }
+}
+
+.bar {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  display: flex;
+  gap: clamp(12px, 3vw, 28px);
+  align-items: center;
+  padding: 4px max(3vw, 14px);
+  background: var(--sky);
+  font-size: 17px;
+
+  /* The ship can be aimed from under the bar. */
+  pointer-events: none;
+
+  b {
+    font-variant-numeric: tabular-nums;
+  }
+
+  span {
+    @media (max-width: 560px) {
+      white-space: nowrap;
+    }
+  }
+
+  button {
+    margin-left: auto;
+    border-color: transparent;
+  }
+}
+
+.story {
+  margin-inline: auto;
+  color: var(--soft);
+  font-size: 16px;
+
+  /* The help text tells the story when the bar is too narrow. */
+  @media (max-width: 1060px) {
+    display: none;
+  }
+}
+
+.key {
+  color: var(--soft);
+
+  @media (max-width: 560px), (hover: none) {
+    display: none;
+  }
+}
+
+.help {
+  position: absolute;
+  top: 66%;
+  left: 50%;
+  width: max-content;
+  max-width: 90vw;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--background);
+  font-size: 17px;
+  text-align: center;
+  translate: -50% 0;
+  pointer-events: none;
+
+  span {
+    display: none;
+    margin-bottom: 6px;
+
+    @media (max-width: 1060px) {
+      display: block;
+    }
+  }
+
+  @media (max-width: 560px) {
+    top: 46%;
+    width: 90vw;
+  }
+}
+
+.end {
+  position: absolute;
+  inset: 0;
+  width: min(340px, 88vw);
+  height: fit-content;
+  margin: auto;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--background);
+  text-align: center;
+
+  p {
+    margin: 8px 0 20px;
+  }
+
+  div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  button:first-child {
+    background: var(--ink);
+    color: var(--background);
+  }
+}
