@@ -9,7 +9,7 @@ const person = {
     return `${this.firstName} ${this.lastName}`;
   },
   role: "Harvard SEAS Research Fellow",
-  degree: "Imperial College London Master’s Student",
+  degree: "MSc with Distinction, Imperial College London",
   avatar: "/images/avatar.jpg",
   email: "guilhermegranchopro@gmail.com",
   location: "London - Lisbon",
@@ -654,7 +654,7 @@ const about = {
             parallel computing.
           </>
         ),
-        gpa: "Distinction Expected",
+        gpa: "Distinction",
         relevant_courses: [
           "Modern Programming Methods",
           "Computational Mathematics",
@@ -1222,7 +1222,7 @@ const about = {
       {
         title: "MSc at Imperial College London",
         description: (
-          <>Enrolled for postgraduate studies (Imperial College London).</>
+          <>Graduated with Distinction (Imperial College London).</>
         ),
         category: "Education",
         year: "2025-2026",
