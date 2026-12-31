@@ -9,7 +9,7 @@ CONDA_BIN := $(CONDA_HOME)/bin/conda
 ENV_FILE := environment.yaml
 
 help: ## Show available targets
-	@awk 'BEGIN {FS\":.*##\"; printf \"Available commands:\\n\"} /^[a-zA-Z0-9_-]+:.*?##/ {printf \"  %-20s %s\\n\", $$1, $$2}' $(MAKEFILE_LIST) | sort
+	@awk 'BEGIN {FS = ":.*## "} /^[a-zA-Z0-9_-]+:.*## / {printf "  %-20s %s\n", $$1, $$2}' $(MAKEFILE_LIST) | sort
 
 conda-install: ## Install or update Miniconda (to $(CONDA_HOME))
 	set -e
