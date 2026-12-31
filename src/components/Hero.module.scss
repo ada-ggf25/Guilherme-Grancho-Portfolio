@@ -12,6 +12,7 @@
   @media (max-width: 680px) {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 14px;
+    padding-top: 6px;
   }
 
   /* Wide screens have room for the equations in the margin of the page. */
@@ -32,6 +33,7 @@
     order: 3;
   }
 
+  /* Next to the portrait, so both are in view when an equation is pressed. */
   @media (max-width: 680px) {
     order: 0;
   }

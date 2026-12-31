@@ -14,8 +14,11 @@
       color 0.2s,
       transform 0.16s var(--ease-out);
 
-    &:hover {
-      color: var(--ink);
+    /* On a touch screen the hover color would stay after the press. */
+    @media (hover: hover) {
+      &:hover {
+        color: var(--ink);
+      }
     }
 
     &:active {
@@ -53,6 +56,21 @@
 
     button {
       min-height: 48px;
+    }
+  }
+
+  /* Two rows show more of them at once and are easier to reach with a thumb. */
+  @media (max-width: 680px) {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-columns: max-content;
+    grid-auto-flow: column;
+    gap: 0 30px;
+    overscroll-behavior-x: contain;
+
+    button {
+      width: 100%;
+      min-height: 44px;
     }
   }
 }

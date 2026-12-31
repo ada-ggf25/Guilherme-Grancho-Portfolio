@@ -11,6 +11,11 @@
     [data-portrait] {
       opacity: 0;
     }
+
+    /* On a small screen the words would show through the invaders. */
+    @media (max-width: 680px) {
+      opacity: 0;
+    }
   }
 
   main {
