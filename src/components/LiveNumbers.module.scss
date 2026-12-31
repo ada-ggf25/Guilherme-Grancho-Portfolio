@@ -1,0 +1,25 @@
+.numbers {
+  min-height: 4.35em;
+  margin-top: 6px;
+  color: var(--soft);
+  font-size: 16px;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1.45;
+
+  span {
+    display: block;
+  }
+
+  @media (max-width: 1179px) {
+    min-height: 1.45em;
+
+    span {
+      display: inline-block;
+      margin-right: 22px;
+    }
+  }
+
+  @media (max-width: 680px) {
+    min-height: 2.9em;
+  }
+}

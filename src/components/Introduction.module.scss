@@ -1,0 +1,50 @@
+.introduction {
+  h1 {
+    font-size: clamp(36px, 4.2vw, 46px);
+    line-height: 1.1;
+  }
+
+  p {
+    max-width: 60ch;
+    margin-top: 14px;
+  }
+
+  h1 + p {
+    margin-top: 18px;
+  }
+
+  p a {
+    color: var(--link);
+
+    &:hover {
+      color: var(--ink);
+    }
+  }
+}
+
+.contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 14px 0 0 -11px;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    font-size: 21px;
+
+    &:hover {
+      color: var(--coral);
+    }
+  }
+}
+
+.introduction .updated {
+  margin-top: 6px;
+  color: var(--soft);
+  font-size: 16px;
+}
