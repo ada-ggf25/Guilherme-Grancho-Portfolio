@@ -27,6 +27,7 @@
   @media (max-width: 680px) {
     flex-wrap: wrap;
     gap: 0 clamp(12px, 4.2vw, 22px);
+    padding-block: 6px;
 
     nav {
       width: 100%;

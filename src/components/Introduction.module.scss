@@ -13,6 +13,25 @@
     margin-top: 18px;
   }
 
+  /* On phones the name and role come before the portrait, and the rest after. */
+  @media (max-width: 680px) {
+    display: contents;
+
+    h1 {
+      font-size: min(36px, 10vw);
+    }
+
+    h1,
+    h1 + p {
+      order: -1;
+    }
+
+    p,
+    h1 + p {
+      margin-top: 0;
+    }
+  }
+
   p a {
     color: var(--link);
 
@@ -30,6 +49,10 @@
   padding: 0;
   list-style: none;
 
+  @media (max-width: 680px) {
+    margin-top: 0;
+  }
+
   a {
     display: grid;
     place-items: center;
@@ -45,6 +68,11 @@
 
 .introduction .updated {
   margin-top: 6px;
+
+  @media (max-width: 680px) {
+    margin-top: -8px;
+  }
+
   color: var(--soft);
   font-size: 16px;
 }
