@@ -103,12 +103,27 @@
   translate: -50% 0;
   pointer-events: none;
 
-  span {
+  .storyHelp {
     display: none;
     margin-bottom: 6px;
 
     @media (max-width: 1060px) {
       display: block;
+    }
+  }
+
+  /* A touch screen has no arrow keys to explain. */
+  .touch {
+    display: none;
+  }
+
+  @media (hover: none) and (pointer: coarse) {
+    .keyboard {
+      display: none;
+    }
+
+    .touch {
+      display: inline;
     }
   }
 

@@ -118,8 +118,13 @@ export function Game({ onLeave }: { onLeave: () => void }) {
       />
       {waiting && !over && (
         <p className={styles.help}>
-          <span>{STORY}</span>
-          Move with the arrow keys and fire with space, or drag and hold.
+          <span className={styles.storyHelp}>{STORY}</span>
+          <span className={styles.keyboard}>
+            Move with the arrow keys and fire with space, or drag and hold.
+          </span>
+          <span className={styles.touch}>
+            Drag to move the ship. It fires while you hold.
+          </span>
         </p>
       )}
       {over && (
