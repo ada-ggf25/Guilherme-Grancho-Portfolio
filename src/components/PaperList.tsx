@@ -10,7 +10,7 @@ function PaperRow({ slug, title, authors, venue, links, figure }: Paper) {
   return (
     <article className={styles.paper}>
       <PaperFigure slug={slug} title={title} figure={figure} />
-      <div>
+      <div className={styles.text}>
         <h3>{title}</h3>
         <p className={styles.authors}>
           {authors.before && keepInitials(authors.before)}
