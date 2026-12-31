@@ -4,7 +4,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 
 const ROOT_DIR = process.cwd();
-const TARGET_PATHS = ["src/app", "src/components", "src/resources"];
+const TARGET_PATHS = ["src"];
 const ALLOWED_EXTENSIONS = new Set([
   ".ts",
   ".tsx",
