@@ -5,12 +5,12 @@ export const background: TimelineSection[] = [
     heading: "Education",
     entries: [
       {
-        date: "Sep 2025 to Sep 2026",
+        date: "2025 to 2026",
         title: "MSc, Applied Computational Science and Engineering",
         text: "Imperial College London, with Distinction",
       },
       {
-        date: "Sep 2021 to Jul 2024",
+        date: "2021 to 2024",
         title: "BSc, Engineering Physics",
         text: "Instituto Superior Técnico, Lisbon",
       },
@@ -26,22 +26,22 @@ export const background: TimelineSection[] = [
       },
       {
         date: "Nov 2023 to Jul 2024",
-        title: "Machine learning researcher",
-        text: "Universidade Federal de Ouro Preto, Brazil, remote from Lisbon",
+        title: "Research Fellow",
+        text: "Universidade Federal de Ouro Preto, Brazil",
       },
       {
         date: "Mar 2024",
-        title: "Virtual reality researcher",
+        title: "Visiting student",
         text: "KU Leuven, Belgium",
       },
       {
         date: "Nov 2023 to Jan 2024",
-        title: "Machine learning researcher",
+        title: "Research intern",
         text: "Institute for Plasmas and Nuclear Fusion, Lisbon",
       },
       {
-        date: "Feb 2023",
-        title: "AI researcher",
+        date: "Jan to Feb 2023",
+        title: "Research intern",
         text: "Brazilian Center for Research in Physics, Rio de Janeiro",
       },
     ],
@@ -66,7 +66,7 @@ export const background: TimelineSection[] = [
     entries: [
       {
         date: "Aug to Sep 2025",
-        title: "AI and data intern",
+        title: "AI engineer intern",
         text: "EY, Lisbon",
       },
       {
@@ -76,12 +76,12 @@ export const background: TimelineSection[] = [
       },
       {
         date: "Jan to Jun 2025",
-        title: "Machine learning engineer",
+        title: "Machine learning developer",
         text: "Eco AI.ly, Lisbon",
       },
       {
         date: "Sep 2024 to Feb 2025",
-        title: "Engineering intern",
+        title: "Student intern",
         text: "DigiQ, Lisbon",
       },
       {
@@ -91,7 +91,7 @@ export const background: TimelineSection[] = [
       },
       {
         date: "Sep to Dec 2023",
-        title: "Frontend web developer",
+        title: "Software engineer",
         text: "AeroTéc, Lisbon",
       },
     ],
@@ -102,7 +102,7 @@ export const background: TimelineSection[] = [
       {
         date: "Nov 2026",
         title: "Invited talk",
-        text: "Orientation Day, Universidade Federal de Ouro Preto",
+        text: "Universidade Federal de Ouro Preto",
       },
       {
         date: "Nov 2024",
@@ -131,18 +131,18 @@ export const background: TimelineSection[] = [
     entries: [
       {
         date: "Aug 2025",
-        title: "SSRN Top Papers list",
-        text: "Quantitative Methods eJournal",
+        title: "Recent Top Papers list",
+        text: "SSRN",
       },
       {
         date: "Jun 2025",
         title: "Winner, medical imaging challenge",
-        text: "LXthon hackathon",
+        text: "LXthon 2025 hackathon",
       },
       {
         date: "May 2025",
-        title: "First place in category, EY AI Challenge",
-        text: "AI for finance",
+        title: "First place, AI for finance category",
+        text: "EY AI Challenge 2025",
       },
       {
         date: "Mar 2024",
@@ -180,6 +180,11 @@ export const background: TimelineSection[] = [
         text: "Imperial College London",
       },
       {
+        date: "Sep to Dec 2023",
+        title: "Aerospace Engineering Student Association (AeroTéc)",
+        text: "Instituto Superior Técnico",
+      },
+      {
         date: "Sep 2015 to Sep 2018",
         title: "Track and field athlete",
         text: "Portuguese Athletics Federation",
@@ -204,17 +209,16 @@ export const background: TimelineSection[] = [
         title: "Compliance and Protocols for Global Clients",
         text: "EY",
       },
-      { date: "Mar 2025", title: "Talent Bootcamp", text: "Magma Studio" },
       { date: "Mar 2024", title: "Personal Finance MBA", text: "Magma Studio" },
       {
         date: "Feb 2024",
-        title: "Mini-School on Particle and Astroparticle Physics, 9th edition",
+        title: "School on Particle and Astroparticle Physics, 9th edition",
         text: "Laboratory of Instrumentation and Experimental Particle Physics, Lisbon",
       },
       {
         date: "Nov 2023",
-        title: "Experimental Physics, online course",
-        text: "MOOC Técnico, Instituto Superior Técnico",
+        title: "Experimental Physics",
+        text: "Instituto Superior Técnico",
       },
     ],
   },
