@@ -6,7 +6,7 @@ export const site = {
   email: "guilhermegranchopro@gmail.com",
   repository: "https://github.com/ada-ggf25/Guilherme-Grancho-Portfolio",
   /** Shown under the introduction and used in the sitemap. Change it with the content. */
-  lastUpdated: "2026-12-31",
+  lastUpdated: "2027-01-01",
 } as const;
 
 export const profiles = {
