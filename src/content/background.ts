@@ -31,7 +31,7 @@ export const background: TimelineSection[] = [
       },
       {
         date: "Mar 2024",
-        title: "Visiting student",
+        title: "Visiting researcher",
         text: "KU Leuven, Belgium",
       },
       {
